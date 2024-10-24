@@ -1,1 +1,56 @@
-Welcome to the Admin wiki!
+# Création VM
+
+![ ](https://github.com/user-attachments/assets/d4597faf-25a5-4168-bf1b-ab00b5a4cff6)
+
+![Sans titre 6](https://github.com/user-attachments/assets/acf99380-c4b4-4e67-88c0-4833fffca91f)
+
+![Sans titre 7](https://github.com/user-attachments/assets/2f9d739d-24d9-4a8b-bb29-fcfd8fd60268)
+
+![Sans titre 8](https://github.com/user-attachments/assets/d79cbb90-667d-4dcd-9319-dbc54f4d38ac)
+
+![Sans titre 9](https://github.com/user-attachments/assets/b801e667-04e9-4f14-a77e-007babff614d)
+
+![Sans titre 10](https://github.com/user-attachments/assets/e8fdeff9-0605-4f45-a89c-08aa9e03403f)
+
+![Sans titre 12](https://github.com/user-attachments/assets/6f1db33d-6e34-469f-adb1-2326e17bf7b7)
+
+![Sans titre 13](https://github.com/user-attachments/assets/90b5f74c-4eaf-4eee-a11b-7c47a11709b0)
+
+# Configuration VM
+
+![Xnip2024-10-24_17-30-14](https://github.com/user-attachments/assets/23554c51-8de7-4464-bfc2-fd3dd51ec317)
+
+![début](https://github.com/user-attachments/assets/b5d0298c-44d6-4671-ba05-56bdc27d3fe9)
+
+![Xnip2024-10-24_17-34-24](https://github.com/user-attachments/assets/c902b0a4-80c4-45fe-a2ec-ccbe61e4edaa)
+
+![Xnip2024-10-24_17-34-56](https://github.com/user-attachments/assets/4da87b60-19b6-460c-8a15-24657cb86908)
+
+![Xnip2024-10-24_17-36-16](https://github.com/user-attachments/assets/c903c783-9e1a-4ac2-b8d5-5a2730e7559d)
+
+![Xnip2024-10-24_17-36-34](https://github.com/user-attachments/assets/6e862cf1-ec19-44db-9e05-77dd289e8e46)
+
+![Xnip2024-10-24_17-37-00](https://github.com/user-attachments/assets/6e80283a-9df5-4c67-a461-fa3704fd055f)
+
+![Xnip2024-10-24_17-37-44](https://github.com/user-attachments/assets/692ec913-a701-405a-a8d5-deccccbf7c7b)
+
+![Xnip2024-10-24_17-39-00](https://github.com/user-attachments/assets/2b2eb3fc-8956-4fb7-9236-94a1eb5cae9a)
+
+![Xnip2024-10-24_17-43-00](https://github.com/user-attachments/assets/b82f5c1b-b2a8-42b3-94da-a1a04f0f9547)
+
+![Xnip2024-10-24_17-43-32](https://github.com/user-attachments/assets/c1705a1a-9b76-42da-a163-70d30c223b75)
+
+![Xnip2024-10-24_17-43-52](https://github.com/user-attachments/assets/7bd0d6b8-90e7-4e6d-96e4-7ec22e1331af)
+
+![Xnip2024-10-24_17-44-05](https://github.com/user-attachments/assets/c2e954b3-3816-4150-aaf6-e9e23f457478)
+
+![Xnip2024-10-24_17-45-27](https://github.com/user-attachments/assets/7698ebdf-8403-490f-816a-51390749bfa0)
+
+![Xnip2024-10-24_17-45-47](https://github.com/user-attachments/assets/ccd496fc-a16d-4bc5-a3e5-991e0e7db114)
+
+![Xnip2024-10-24_17-47-12](https://github.com/user-attachments/assets/f421d64e-8a2a-4b08-8d12-58f17a0d119e)
+
+![Xnip2024-10-24_17-47-25](https://github.com/user-attachments/assets/3f2d4769-c498-4f55-b89b-5368fef6888b)
+
+
+
