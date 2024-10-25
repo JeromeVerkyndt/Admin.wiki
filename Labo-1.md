@@ -62,21 +62,33 @@ Allez sur votre navigateur depuis cette même page et tappez 192.16.0.12 dans vo
 
 # Création VM
 
+Cliquez sur le bouton "Create VM" situé en haut à droite de l'interface ou faites un clic droit sur le nœud de votre hyperviseur et sélectionnez "Create VM".
+> La fenêtre de création de la VM s’ouvre et vous demandera de renseigner plusieurs informations: 
 ![ ](https://github.com/user-attachments/assets/d4597faf-25a5-4168-bf1b-ab00b5a4cff6)
 
+Configuration initiale, nom de la VM : Entrez un nom distinct pour chaque machine virtuelle, comme VM1, VM2 ou VM3.
 ![Sans titre 6](https://github.com/user-attachments/assets/acf99380-c4b4-4e67-88c0-4833fffca91f)
 
+Dans l’onglet "OS", sélectionnez l’ISO de Debian qu'on a précédemment téléchargé dans la section ISO Images de l’hyperviseur. Ce fichier ISO sera utilisé pour installer Debian sur chaque VM.
 ![Sans titre 7](https://github.com/user-attachments/assets/2f9d739d-24d9-4a8b-bb29-fcfd8fd60268)
 
+Dans la section "Hard Disk", spécifiez 4 Go comme taille de stockage pour chaque machine virtuelle.
 ![Sans titre 8](https://github.com/user-attachments/assets/d79cbb90-667d-4dcd-9319-dbc54f4d38ac)
 
+Dans l'onglet "Network", vous définirez les bridges auxquels la VM sera connectée : 
+* VM1 : Sélectionnez bridge1.
+* VM2 : Sélectionnez bridge2.
 ![Sans titre 9](https://github.com/user-attachments/assets/b801e667-04e9-4f14-a77e-007babff614d)
 
 ![Sans titre 10](https://github.com/user-attachments/assets/e8fdeff9-0605-4f45-a89c-08aa9e03403f)
 
+VM3 : Sélectionnez bridge1 pour la première interface. Une fois la VM créée,
+> ajoutez une seconde interface connectée à bridge2 en allant dans Hardware > Add > Network Device.
 ![Sans titre 12](https://github.com/user-attachments/assets/6f1db33d-6e34-469f-adb1-2326e17bf7b7)
 
 ![Sans titre 13](https://github.com/user-attachments/assets/90b5f74c-4eaf-4eee-a11b-7c47a11709b0)
+
+Avec cette configuration, VM1 pourra communiquer avec VM2 via VM3, qui fera office de passerelle entre bridge1 et bridge2.
 
 # Configuration VM
 
