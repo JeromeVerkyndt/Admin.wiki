@@ -3,5 +3,5 @@
 Nom Prénom | Pseudo Github 
 --- | -------------
 Verkyndt Jerome | VerkyndtJerome 
- Florian |   Fscalais
- Tony |   Schuuka
+ Scalais Florian |   Fscalais
+ Tran Thi Tony |   Schuuka
