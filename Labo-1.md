@@ -27,6 +27,11 @@
 Faites une connexion à distance directement sur une machine dans le LAN du labo  
 ![image](https://github.com/user-attachments/assets/63dfbea5-d7e2-4e4b-90c5-fea425b15627)  
 ![image](https://github.com/user-attachments/assets/977ce8b0-367d-4dc7-8c03-3579790a6314)
+
+Vous devriez arriver sur cette page :  
+![image](https://github.com/user-attachments/assets/1a53526b-2e08-4772-910c-be8864f8dc50)
+Username : stu12
+Password : Test1234 
   
 
 
