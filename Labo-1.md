@@ -1,14 +1,26 @@
 # Installation de Proxmox  
 
 1. Installer avec Install Proxmox VE (Graphical)  
+![image](https://github.com/user-attachments/assets/0f5e8520-b384-458b-98ae-6237dafea87b)
+  
 
 2. Accepter la licence  
+ 
+![image](https://github.com/user-attachments/assets/2abc5e8b-217e-4a6c-b753-3f99b6dea2af)
+
 
 3. Sélectionner le bon disque dur  
+![image](https://github.com/user-attachments/assets/e183bc97-f610-4b3e-8be1-40c0b7400302)
+  
 
 4. Choisissez une localisation et un fuseau horaire cohérent  
+![image](https://github.com/user-attachments/assets/1776d343-ee6b-42d8-807d-fa98ff6bf086)
+  
 
 5.  Choissisez un mot de passe sécurisé  
+
+![image](https://github.com/user-attachments/assets/3c8bca3e-eaf2-48f1-b2b1-05ae544af377)
+  
 
 6. Configuration réseau:  
 - Hostname (FQDN) est hyp-stu-121.ephec.lab  
