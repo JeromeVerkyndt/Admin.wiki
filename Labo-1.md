@@ -31,7 +31,13 @@ Faites une connexion à distance directement sur une machine dans le LAN du labo
 Vous devriez arriver sur cette page :  
 ![image](https://github.com/user-attachments/assets/1a53526b-2e08-4772-910c-be8864f8dc50)  
 - Username : stu12  
-- Password : Test1234 
+- Password : Test1234  
+
+Allez sur votre navigateur depuis cette même page et tappez 192.16.0.12 dans votre barre de recherche navigateur. Vous devriez arrivez sur cette page de connexion.  
+- Utilisateur : root  
+- Mot de passe : Test1234
+![image](https://github.com/user-attachments/assets/52f58e24-2880-4730-8468-8481784160de)
+
   
 
 
