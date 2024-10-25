@@ -141,7 +141,7 @@ Installez GRUB, le programme de démarrage, sur le disque principal pour permett
 ![Xnip2024-10-24_17-47-12](https://github.com/user-attachments/assets/f421d64e-8a2a-4b08-8d12-58f17a0d119e)
 ![Xnip2024-10-24_17-47-25](https://github.com/user-attachments/assets/3f2d4769-c498-4f55-b89b-5368fef6888b)
 
-Une fois GRUB installé, redémarrez pour appliquer les configurations. L’installation est alors terminée, et la VM est prête à l’emploi.
+Une fois GRUB installé, redémarrez pour appliquer les configurations. L’installation est alors terminée.
 
 # Configuration des VM (et router)
 
