@@ -2,6 +2,6 @@
 ## Contributeurs
 Nom Prénom | Pseudo Github 
 --- | -------------
-Verkyndt Jerome | Verkyndt Jerome 
+Verkyndt Jerome | VerkyndtJerome 
  Florian |   
  Tony |   
