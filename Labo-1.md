@@ -90,12 +90,13 @@ VM3 : Sélectionnez bridge1 pour la première interface. Une fois la VM créée,
 
 Avec cette configuration, VM1 pourra communiquer avec VM2 via VM3, qui fera office de passerelle entre bridge1 et bridge2.
 
+<details>
 # Configuration VM
 
 Démarrage de la VM et sélection de l’installation graphique
 Lancez la VM via Proxmox et sélectionnez Installation graphique dans le menu de démarrage de Debian,
  après ça sélectionnez la langue (ex : Français) et le pays (ex : Belgique). Ces choix définissent la langue par défaut et le fuseau horaire du système.
-
+</details>
 ![Xnip2024-10-24_17-30-14](https://github.com/user-attachments/assets/23554c51-8de7-4464-bfc2-fd3dd51ec317)
 
 Configuration réseau : 
