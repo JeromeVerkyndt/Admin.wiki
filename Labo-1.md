@@ -17,6 +17,11 @@
 - Le DNS Server est 1.1.1.1  
 ![image](https://github.com/user-attachments/assets/49217fd3-20d6-4f6e-8163-db5cd2d2f3ad)  
 
+7. Cliquez sur install pour finir l'installation  
+
+![image](https://github.com/user-attachments/assets/8f0a7705-220a-4063-8417-cd4cf17c607e)
+
+
 # Connexion au jump depuis le réseau de l'EPHEC  
 
 Faites une connexion à distance directement sur une machine dans le LAN du labo  
