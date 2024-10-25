@@ -10,11 +10,23 @@
 
 5.  Choissisez un mot de passe sécurisé  
 
-6. Configuration réseau: - Hostname (FQDN) est hyp-stu-121.ephec.lab  
+6. Configuration réseau:  
+- Hostname (FQDN) est hyp-stu-121.ephec.lab  
 - Ip Adress (CIDR) est 192.16.0.12 /24  
 - La Gateway est 192.16.0.1  
 - Le DNS Server est 1.1.1.1  
-![image](https://github.com/user-attachments/assets/49217fd3-20d6-4f6e-8163-db5cd2d2f3ad)
+![image](https://github.com/user-attachments/assets/49217fd3-20d6-4f6e-8163-db5cd2d2f3ad)  
+
+# Connexion au jump depuis le réseau de l'EPHEC  
+
+Faites une connexion à distance directement sur une machine dans le LAN du labo  
+![image](https://github.com/user-attachments/assets/63dfbea5-d7e2-4e4b-90c5-fea425b15627)  
+![image](https://github.com/user-attachments/assets/977ce8b0-367d-4dc7-8c03-3579790a6314)
+  
+
+
+ 
+
 
 
 
