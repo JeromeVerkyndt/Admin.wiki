@@ -1,3 +1,25 @@
+# Installation de Proxmox  
+
+1. Installer avec Install Proxmox VE (Graphical)  
+
+2. Accepter la licence  
+
+3. Sélectionner le bon disque dur  
+
+4. Choisissez une localisation et un fuseau horaire cohérent  
+
+5.  Choissisez un mot de passe sécurisé  
+
+6. Configuration réseau: - Hostname (FQDN) est hyp-stu-121.ephec.lab  
+- Ip Adress (CIDR) est 192.16.0.12 /24  
+- La Gateway est 192.16.0.1  
+- Le DNS Server est 1.1.1.1  
+![image](https://github.com/user-attachments/assets/49217fd3-20d6-4f6e-8163-db5cd2d2f3ad)
+
+
+
+
+
 # Création VM
 
 ![ ](https://github.com/user-attachments/assets/d4597faf-25a5-4168-bf1b-ab00b5a4cff6)
