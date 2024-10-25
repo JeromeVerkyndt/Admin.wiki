@@ -30,8 +30,8 @@ Faites une connexion à distance directement sur une machine dans le LAN du labo
 
 Vous devriez arriver sur cette page :  
 ![image](https://github.com/user-attachments/assets/1a53526b-2e08-4772-910c-be8864f8dc50)  
-Username : stu12
-Password : Test1234 
+- Username : stu12  
+- Password : Test1234 
   
 
 
