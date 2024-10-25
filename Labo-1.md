@@ -92,41 +92,56 @@ Avec cette configuration, VM1 pourra communiquer avec VM2 via VM3, qui fera offi
 
 # Configuration VM
 
+Démarrage de la VM et sélection de l’installation graphique
+Lancez la VM via Proxmox et sélectionnez Installation graphique dans le menu de démarrage de Debian,
+ après ça sélectionnez la langue (ex : Français) et le pays (ex : Belgique). Ces choix définissent la langue par défaut et le fuseau horaire du système.
+
 ![Xnip2024-10-24_17-30-14](https://github.com/user-attachments/assets/23554c51-8de7-4464-bfc2-fd3dd51ec317)
+
+Configuration réseau : 
+Configurez le réseau manuellement.
+Adresse IP et masque : Entrez l’adresse IP et le masque de sous-réseau pour chaque VM : 
 
 ![début](https://github.com/user-attachments/assets/b5d0298c-44d6-4671-ba05-56bdc27d3fe9)
 
 ![Xnip2024-10-24_17-34-24](https://github.com/user-attachments/assets/c902b0a4-80c4-45fe-a2ec-ccbe61e4edaa)
 
-![Xnip2024-10-24_17-34-56](https://github.com/user-attachments/assets/4da87b60-19b6-460c-8a15-24657cb86908)
+DNS : Utilisez le DNS de Google 8.8.8.8.
 
+![Xnip2024-10-24_17-34-56](https://github.com/user-attachments/assets/4da87b60-19b6-460c-8a15-24657cb86908)
+Attribuez un nom correspondant à chaque VM
 ![Xnip2024-10-24_17-36-16](https://github.com/user-attachments/assets/c903c783-9e1a-4ac2-b8d5-5a2730e7559d)
 
+Utilisez formation.lab comme nom de domaine.
 ![Xnip2024-10-24_17-36-34](https://github.com/user-attachments/assets/6e862cf1-ec19-44db-9e05-77dd289e8e46)
 
+Définissez un mot de passe root sécurisé.
 ![Xnip2024-10-24_17-37-00](https://github.com/user-attachments/assets/6e80283a-9df5-4c67-a461-fa3704fd055f)
+
+Partitionnement du disque :
+* Choisissez le partitionnement assisté pour utiliser l’intégralité du disque alloué à la VM. Optez pour une partition unique pour simplifier la configuration.
 
 ![Xnip2024-10-24_17-37-44](https://github.com/user-attachments/assets/692ec913-a701-405a-a8d5-deccccbf7c7b)
 
 ![Xnip2024-10-24_17-39-00](https://github.com/user-attachments/assets/2b2eb3fc-8956-4fb7-9236-94a1eb5cae9a)
-
+Sélectionnez non afin de pouvoir continuer, nous n'avons pas d'autres support d'installation. Appuyer sur oui vous renverra à cette étape indéfiniment.
 ![Xnip2024-10-24_17-43-00](https://github.com/user-attachments/assets/b82f5c1b-b2a8-42b3-94da-a1a04f0f9547)
 
 ![Xnip2024-10-24_17-43-32](https://github.com/user-attachments/assets/c1705a1a-9b76-42da-a163-70d30c223b75)
 
 ![Xnip2024-10-24_17-43-52](https://github.com/user-attachments/assets/7bd0d6b8-90e7-4e6d-96e4-7ec22e1331af)
-
+Pas de mandataire pour le moment donc laissez vide
 ![Xnip2024-10-24_17-44-05](https://github.com/user-attachments/assets/c2e954b3-3816-4150-aaf6-e9e23f457478)
 
 ![Xnip2024-10-24_17-45-27](https://github.com/user-attachments/assets/7698ebdf-8403-490f-816a-51390749bfa0)
-
+Sélection des logiciels,
+installez les logiciels nécessaires pour la VM
 ![Xnip2024-10-24_17-45-47](https://github.com/user-attachments/assets/ccd496fc-a16d-4bc5-a3e5-991e0e7db114)
-
+Installez GRUB, le programme de démarrage, sur le disque principal pour permettre à la VM de démarrer Debian correctement.
 ![Xnip2024-10-24_17-47-12](https://github.com/user-attachments/assets/f421d64e-8a2a-4b08-8d12-58f17a0d119e)
-
 ![Xnip2024-10-24_17-47-25](https://github.com/user-attachments/assets/3f2d4769-c498-4f55-b89b-5368fef6888b)
 
-
+Une fois GRUB installé, redémarrez pour appliquer les configurations. L’installation est alors terminée, et la VM est prête à l’emploi.
 
 # Configuration des VM (et router)
 
