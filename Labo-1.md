@@ -149,8 +149,9 @@ Il faut configurer la VM3 qui sera le routeur entre internet, la VM1 et VM2.
 
 Tapé la commande pour modifier le fichier d'interfaces. 
 
-"nano /etc/network/interfaces"
-
+```
+nano /etc/network/interfaces
+```
 Et ajouter la configuration pour les deux autres réseaux comme ci-dessous
 
 ![Sans titre](https://github.com/user-attachments/assets/4d5c4705-b610-43a6-96b9-d4ec1ec981b8)
@@ -158,19 +159,27 @@ Et ajouter la configuration pour les deux autres réseaux comme ci-dessous
 
 Ensuite pour redémarrer la configuration après l'avoir modifiée tapée.
 
-"systemctl restart networking"
+```
+systemctl restart networking
+```
 
 Ensuite pour activer le routage, ouvre le fichier de conf comme celui-ci
 
-"nano /etc/sysctl.conf"
+```
+nano /etc/sysctl.conf
+```
 
 Et ajouter la ligne suivante dedans.
 
-"net.ipv4.ip_forward = 1"
+```
+net.ipv4.ip_forward = 1
+```
 
 Appliquer les changements avec la commandes suivante
 
-"sysctl -p"
+```
+sysctl -p
+```
 
 Apres ça normalement notre VM3 fonctionne bien comme un routeur et les VM peuvent se ping en passant par le routeur.
 
