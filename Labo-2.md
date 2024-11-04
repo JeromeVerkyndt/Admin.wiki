@@ -2,7 +2,19 @@
 
 ![image png](https://github.com/user-attachments/assets/8e0df528-7a13-4ecb-8b36-e7a5489dc22b)
 
+Pour le paramétrage réseau du deuxième Proxmox configuré comme ci-dessous.
+
+Hostname (FQDN) : hyp-stu-121.ephec.lab
+
+IP Address : 172.16.0.212
+
+La Gateway : 172.16.0.1
+
+DNS Server : Celui que vous voulez (ici 1.1.1.1)
+
 ![image](https://github.com/user-attachments/assets/6b98b5b8-b499-4ec1-9ffe-18f65c1f2577)
+
+Valider et installer complètement Proxmox.
 
 ![image-2](https://github.com/user-attachments/assets/610107cf-cb8b-48a7-8e6e-0d0a74a0972a)
 
