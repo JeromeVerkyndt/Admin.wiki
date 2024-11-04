@@ -4,7 +4,7 @@
 
 Pour le paramétrage réseau du deuxième Proxmox configuré comme ci-dessous.
 
-Hostname (FQDN) : hyp-stu-121.ephec.lab
+Hostname (FQDN) : hyp-stu-122.ephec.lab (erreur sur le screen)
 
 IP Address : 172.16.0.212
 
