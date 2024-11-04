@@ -61,7 +61,7 @@ Ici nous allons créer un cluster sur le premier hyperviseur pour pouvoir gérer
 Cluster name : cluster-12  
 Cluster Network : migration  
 ![image-10](https://github.com/user-attachments/assets/a360a183-4c5f-4850-9b27-049a3848220e)  
-Ici cliquez sur copy pour pouvoir avoir les paramètres du cluster.  
+Ici cliquez sur join information puis sur copy pour pouvoir avoir les paramètres du cluster.  
 ![image-11](https://github.com/user-attachments/assets/46a0077b-d6a3-439f-90c0-8feec2c6b5b6)
 
 ![image-12](https://github.com/user-attachments/assets/72e2dc55-b5aa-4c72-be1b-7c2d8e35190c)
