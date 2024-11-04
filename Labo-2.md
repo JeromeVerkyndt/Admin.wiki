@@ -63,6 +63,6 @@ Cluster Network : migration
 ![image-10](https://github.com/user-attachments/assets/a360a183-4c5f-4850-9b27-049a3848220e)  
 Ici cliquez sur join information puis sur copy pour pouvoir avoir les paramètres du cluster.  
 ![image-11](https://github.com/user-attachments/assets/46a0077b-d6a3-439f-90c0-8feec2c6b5b6)
-
+Ensuite allez sur le deuxième hyperviseur et cliquez sur join cluster, coller ce que vous venez de copier dans 'information', mettez le password que vous utilisez pour vous connectez au premier hyperviseur, et dans cluster network mettez le bridge migration.
 ![image-12](https://github.com/user-attachments/assets/72e2dc55-b5aa-4c72-be1b-7c2d8e35190c)
 
