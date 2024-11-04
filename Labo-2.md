@@ -66,3 +66,7 @@ Ici cliquez sur join information puis sur copy pour pouvoir avoir les paramètre
 Ensuite allez sur le deuxième hyperviseur et cliquez sur join cluster, coller ce que vous venez de copier dans 'information', mettez le password que vous utilisez pour vous connectez au premier hyperviseur, et dans cluster network mettez le bridge migration. Enfin cliquez sur Join Cluster.   
 ![image-12](https://github.com/user-attachments/assets/72e2dc55-b5aa-4c72-be1b-7c2d8e35190c)
 
+Malheureusement on ne pouvait pas continuer la suite car on n'arrive plus à se connecter au 2ème hyperviseur même si les 2 hyperviseur peuvent communiquer car les pings entre eux fonctionnent.
+
+![image](https://github.com/user-attachments/assets/2e5bcbf9-7010-4e5d-92c9-dcffb2039206)
+
