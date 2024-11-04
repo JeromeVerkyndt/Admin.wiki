@@ -1,4 +1,4 @@
-# t
+# Création deuxième Proxmox.
 
 ![image png](https://github.com/user-attachments/assets/8e0df528-7a13-4ecb-8b36-e7a5489dc22b)
 
@@ -8,32 +8,35 @@
 
 ![image-3](https://github.com/user-attachments/assets/efabe6fd-debf-4af2-a56f-49753ccdf37b)
 
-# Créez trois nouveaux Linux bridges 
+# Créez trois nouveaux Linux bridges. 
 
-
-![image-6](https://github.com/user-attachments/assets/8e12936a-6a3a-46a9-bd4b-8ac5a962fe1a)
 
 ![image-4](https://github.com/user-attachments/assets/f10e1d03-b4db-4f56-9ef3-b4feeeff6ac9)
 
-Un bridge que vous appelez 'san'
-Donnez-lui l’IP 10.250.1.212 et l'IP 10.250.1.212 sur le deuxième Proxmox
-Mettez le MTU à 9000
+Un bridge que vous appelez 'san'.
+
+Donnez-lui l’IP 10.250.1.212 et l'IP 10.250.1.212 sur le deuxième Proxmox.
+
+Mettez le MTU à 9000.
 
 ![image-5](https://github.com/user-attachments/assets/987d414c-e276-428f-b427-36ef18be3239)
 
 
-Un bridge que vous appelez 'migration'
-Donnez-lui l’IP 10.250.12.12
+Un autre bridge que vous appelez 'migration'.
+
+Donnez-lui l’IP 10.250.12.12.
 
 ![image-8](https://github.com/user-attachments/assets/20c8005e-1422-4a43-a1a8-41eb67bc901f)
 
-Et sur le deuxième Proxmox avec l'IP 10.250.12.212
+Et sur le deuxième Proxmox avec l'IP 10.250.12.212.
 
 ![image-7](https://github.com/user-attachments/assets/99597fd4-03ba-4783-8655-4a0af68b3f6d)
 
-Un bridge que vous appelez 'lan'
-Ne lui donnez pas d’IP
-Activez les VLAN dessus
+Un dernier bridge que vous appelez 'lan'.
+
+Ne lui donnez pas d’IP.
+
+Activez les VLAN dessus.
 
 ![image-9](https://github.com/user-attachments/assets/69f22686-e63e-421c-8abd-21d9d0fd27c8)
 
@@ -41,7 +44,7 @@ Activez les VLAN dessus
 
 
 
-# ______
+# Création des cluster.
 ![image-10](https://github.com/user-attachments/assets/a360a183-4c5f-4850-9b27-049a3848220e)
 
 ![image-11](https://github.com/user-attachments/assets/46a0077b-d6a3-439f-90c0-8feec2c6b5b6)
