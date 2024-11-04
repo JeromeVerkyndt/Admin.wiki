@@ -69,4 +69,9 @@ Ensuite allez sur le deuxième hyperviseur et cliquez sur join cluster, coller c
 Malheureusement on ne pouvait pas continuer la suite car on n'arrive plus à se connecter au 2ème hyperviseur même si les 2 hyperviseur peuvent communiquer car les pings entre eux fonctionnent.
 
 ![image](https://github.com/user-attachments/assets/2e5bcbf9-7010-4e5d-92c9-dcffb2039206)
+![image](https://github.com/user-attachments/assets/24cf1e8a-cdeb-4043-94f9-10b83c51bc92)
+
+alors que on peut voir que notre cluster a bien été créé : 
+![image](https://github.com/user-attachments/assets/bb65337f-1a43-4595-9af3-2cadbb65c546)
+
 
