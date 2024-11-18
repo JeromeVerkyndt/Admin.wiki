@@ -1,3 +1,5 @@
+Dans ce laboratoire, nous allons créer deux nouvelles VM Windows. Une VM Windows serveur qui aura comme rôle (DNS, DHCP, Active Directory Domain Service et File Sharing). Et aussi une VM Windows client.
+
 # Avant de commencer le labo:
 
 Supprimé les stockages ZFS sur les hyperviseurs
