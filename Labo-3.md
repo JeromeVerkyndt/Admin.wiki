@@ -99,12 +99,26 @@ Choisissez la version IPv4
 Pour la VM client la configuration s'arrête ici.
 
 # Installation des services:
+On va ajouter des features a notre serveur.
+On peut laisser la configuration de base et cliquer sur next jusqu'a "Server Roles"
 ![Sans titre 9](https://github.com/user-attachments/assets/50ea4aa1-af3d-40b9-8bf8-56afd5b04722)
 ![Sans titre 10](https://github.com/user-attachments/assets/262ee46f-7eb7-4c4e-a0ca-ef59b1785c8f)
 ![Sans titre 11](https://github.com/user-attachments/assets/78bbe3ec-4596-41f7-9b9b-9a65309c0c58)
+On peut ajouter on peux cocher les features que l'on veut ajouter a notre serveur dans notre cas ici vous pouvez cocher:
+* DNS server
+* DHCP server
+* Active Directory Domain Service
+
+Puis faire next jusqu'a l'instalation des features.
 ![Sans titre 12](https://github.com/user-attachments/assets/cfc097a3-1b85-4a47-88ce-fdcf095324bf)
 ![Sans titre 13](https://github.com/user-attachments/assets/29446cc6-ecfb-4d84-8c25-99ddbcd4cb4a)
+Apres ceci on peut voir un signal attention apparaitre en haut de notre page de management de server. 
+
+Quand on clique dessu on peut voir qu'on peut promouvoir notre domaine controller, c'est ce qu'on va faire.
 ![Sans titre 14](https://github.com/user-attachments/assets/c1d592f0-9e80-4ccf-bdeb-d405e985c85f)
+
+On peut donner le nom de domaine que l'on a prevu pour notre réseau dans notre cas "formation.lab" et ensuite on peut laisser les paramètres par de base jusqu'a l'instalation.
 ![Sans titre 15](https://github.com/user-attachments/assets/746bbcd1-7d9f-450c-853d-6319f94b31af)
 ![Sans titre 16](https://github.com/user-attachments/assets/7e27f0ca-f94f-40c8-913d-1f815ee18a9b)
+Apres ceci on nous propose de redémarer la machine c'est ce que l'on va faire et ensuite une fois redémaré on peut tester l'instalation dans le terminal avec la commande "dcdiag".
 ![Sans titre 17](https://github.com/user-attachments/assets/8e732759-59b9-42cd-8b01-ef5e2d5637b8)
