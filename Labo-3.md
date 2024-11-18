@@ -14,19 +14,36 @@ Créer aussi un répertoire au niveau du data center avec les réglages suivants
 
 
 
-# début
+# Création du Windows Server
+
+Créer une nouvelle VM
 
 ![4](https://github.com/user-attachments/assets/043a933e-b217-4408-ac86-35fd9670dc0b)
 
+Prenez comme image ISO l'image de Windows Server préalablement installée dans les ISO.
+Ajouter aussi des pilotes "l'iso des pilotes virtio" préalablement téléchargé.
+Voilà les ISO de Windows Server:
+Voilà les l'iso des pilotes virtio:
+
 ![5](https://github.com/user-attachments/assets/b5e172f1-f9f3-498b-adf1-96691ac7c193)
 
+Mettez les configurations suivantes pour le système avec les répertoires créés précédemment.
+
 ![6](https://github.com/user-attachments/assets/f82e481e-74c2-424e-8b6a-0e3b5d5408c6)
+
+Maximum 50 Go pour la VM
 
 ![7](https://github.com/user-attachments/assets/a28d0717-cd49-4044-89f9-f05073220d8e)
 
 ![8](https://github.com/user-attachments/assets/ed402c90-3a7e-40f7-9055-6397bfe57ab5)
 
+Pour le réseau, choisissez le réseau "LAN".
+
 ![9](https://github.com/user-attachments/assets/8807797b-8294-4aab-8201-a1d35ece3de3)
+
+Confirmer la création de la VM.
+
+# Configurer l'installation de la VM Windows.
 
 ![10](https://github.com/user-attachments/assets/828193bc-fba8-4c2e-8862-4ccf983badc1)
 
