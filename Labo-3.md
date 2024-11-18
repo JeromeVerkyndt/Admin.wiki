@@ -1,3 +1,6 @@
+TP réalisé par Jerome, Florian et Tony.
+
+
 Dans ce laboratoire, nous allons créer deux nouvelles VM Windows. Une VM Windows serveur qui aura comme rôle (DNS, DHCP, Active Directory Domain Service et File Sharing). Et aussi une VM Windows client.
 
 # Avant de commencer le labo:
@@ -122,3 +125,82 @@ On peut donner le nom de domaine que l'on a prevu pour notre réseau dans notre 
 ![Sans titre 16](https://github.com/user-attachments/assets/7e27f0ca-f94f-40c8-913d-1f815ee18a9b)
 Apres ceci on nous propose de redémarer la machine c'est ce que l'on va faire et ensuite une fois redémaré on peut tester l'instalation dans le terminal avec la commande "dcdiag".
 ![Sans titre 17](https://github.com/user-attachments/assets/8e732759-59b9-42cd-8b01-ef5e2d5637b8)
+
+# Configuration du serveur DHCP
+
+Toujours dans le Server Manager, on vas dans Tools, sélectionnez DHCP. Cela ouvre l'interface de gestion du serveur DHCP.
+![image](https://github.com/user-attachments/assets/e1b7072a-0879-4265-b1f7-03d88d012bc4)
+
+Créer une plage :
+* Sur le serveur DHCP, puis sur IPv4.
+* Clic droit et sélectionnez New Scope.
+
+![image](https://github.com/user-attachments/assets/66db5d4f-cd09-4fc8-b56b-c2aaa81072c7)
+![image](https://github.com/user-attachments/assets/dadc9b49-600b-40e8-b4ab-5655983468d9)
+
+Configurer la plage d'IP : 
+
+![image](https://github.com/user-attachments/assets/6f90ad0c-6672-4ec7-bf33-f5a2cb557bb0)
+![image](https://github.com/user-attachments/assets/d7922691-aeff-4ad1-9a59-0895b2f70bac)
+
+Configurer la durée (lease duration): 
+
+![image](https://github.com/user-attachments/assets/f881bfa8-0e19-42b9-b923-f0dbdf3e759c)
+
+Configurer manuellement le default gateway : 
+
+![image](https://github.com/user-attachments/assets/6153b00a-88d1-4d60-b6b6-467f6c25c965)
+![image](https://github.com/user-attachments/assets/9a335800-a5ca-430d-a8b8-3cd3c2a22421)
+
+# Configuration du serveur DNS
+
+Dans cette section, nous commencerons par configurer une zone de recherche inversée sur le serveur DNS associé à l'Active Directory. Ensuite, nous apprendrons à créer des enregistrements PTR pour permettre la résolution inverse des adresses IP.
+
+Accéder à l'interface DNS :
+Dans le Server Manager, allez dans Tools > DNS.
+Vous verrez vos zones de recherche directes existantes, tandis que la section des zones de recherche inversée sera vide.
+
+![image](https://github.com/user-attachments/assets/64390e19-bc72-4ec9-b68c-ae91d836d655)
+
+L'étape intitulée Nom de la zone de recherche inversée est cruciale, car elle contient le champ ID réseau, où il faut spécifier le sous-réseau correspondant à la zone de recherche inversée.
+Dans cet exemple, "10.12.1.1" est indiqué, car cette zone est liée au réseau "10.12.1.0/24". La zone sera alors nommée : 1.12.10.in-addr.arpa.
+![image](https://github.com/user-attachments/assets/aad64c88-e749-4764-8835-23087e58831e)
+![image](https://github.com/user-attachments/assets/b4356b5d-9349-4495-9390-b75aaad9ff31)
+
+# Configuration de l'Active Directory
+
+Dans Server Manager, allez dans Tools > Active Directory Users and Computers pour accéder à l'interface de gestion de l'Active Directory.
+
+![image](https://github.com/user-attachments/assets/a18e9e87-ec75-4953-b202-14da3392d552)
+![image](https://github.com/user-attachments/assets/d7b6bd43-8fb0-4af0-8c38-eb43699b010d)
+
+Création des OU : utilisateurs, groupes et ordinateurs
+
+![image](https://github.com/user-attachments/assets/d2e61638-343d-4eff-85be-b5eb48b9e69e)
+![image](https://github.com/user-attachments/assets/99e448f2-9f95-4788-8c41-b94a79ae58e9)
+
+Création des groupes : 
+* Dans l'OU groupes -> clic droit -> nouveau groupe
+* et on le nomme student
+
+![image](https://github.com/user-attachments/assets/e5bf91c8-8214-4e7a-a758-93b364235fe6)
+![image](https://github.com/user-attachments/assets/403dfdf9-b13f-445b-918d-42c16e3f9288)
+
+Création des users : 
+* Dans l'OU utilisateurs -> clic droit -> nouveau user
+* Création du mdp
+
+![image](https://github.com/user-attachments/assets/f9e5c3a8-f9b0-4d6d-933e-6c2409074d5c)
+![image](https://github.com/user-attachments/assets/e22c27ae-5d76-4926-8e46-de03a106f246)
+![image](https://github.com/user-attachments/assets/e5f1278f-9565-4f57-902f-afb1a585d80f)
+
+Ajout des users fraichement créé dans leur groupe assigné : 
+
+![image](https://github.com/user-attachments/assets/07f203ec-40d4-4b07-b160-5ea35673da0d)
+![image](https://github.com/user-attachments/assets/e7d287ee-4ef9-47be-be25-aef40d6959a9)
+
+Cliquez sur Add, puis sur Advanced pour rechercher les utilisateurs.
+
+Cliquez sur Find Now, sélectionnez les utilisateurs souhaités, puis ajoutez-les au groupe.
+
+![image](https://github.com/user-attachments/assets/0824fecc-da7d-4fa2-a465-c5b539982621)
