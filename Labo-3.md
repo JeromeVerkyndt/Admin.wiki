@@ -93,3 +93,13 @@ Cliquer pour mettre une IP
 Choisissez la version IPv4
 
 ![Sans titre 7](https://github.com/user-attachments/assets/55a45c33-560f-49d1-9a94-733b09be5855)
+![Sans titre 8](https://github.com/user-attachments/assets/897a46f9-9f5e-4a2f-986e-9768a28884c1)
+![Sans titre 9](https://github.com/user-attachments/assets/50ea4aa1-af3d-40b9-8bf8-56afd5b04722)
+![Sans titre 10](https://github.com/user-attachments/assets/262ee46f-7eb7-4c4e-a0ca-ef59b1785c8f)
+![Sans titre 11](https://github.com/user-attachments/assets/78bbe3ec-4596-41f7-9b9b-9a65309c0c58)
+![Sans titre 12](https://github.com/user-attachments/assets/cfc097a3-1b85-4a47-88ce-fdcf095324bf)
+![Sans titre 13](https://github.com/user-attachments/assets/29446cc6-ecfb-4d84-8c25-99ddbcd4cb4a)
+![Sans titre 14](https://github.com/user-attachments/assets/c1d592f0-9e80-4ccf-bdeb-d405e985c85f)
+![Sans titre 15](https://github.com/user-attachments/assets/746bbcd1-7d9f-450c-853d-6319f94b31af)
+![Sans titre 16](https://github.com/user-attachments/assets/7e27f0ca-f94f-40c8-913d-1f815ee18a9b)
+![Sans titre 17](https://github.com/user-attachments/assets/8e732759-59b9-42cd-8b01-ef5e2d5637b8)
