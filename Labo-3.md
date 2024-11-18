@@ -65,3 +65,31 @@ Confirmer la création de la VM.
 
 ![Sans titre 7](https://github.com/user-attachments/assets/33a4160e-9e47-47db-a30b-485e43e9a51c)
 
+# Configurer la VM Windows :
+
+Vous pouvez maintenant lancer la VM Windows
+NB : si vous n'arrivez pas à afficher le champ de connexion avec "Crlt+Alt+Delete" il y a un bouton prévu pour ça, voir image ci-dessous.
+
+![Sans titre](https://github.com/user-attachments/assets/01752eb3-2133-4241-96b4-46c7108b5ab8)
+
+On doit maintenant installer la carte réseau pour pouvoir donner une IP statique au serveur. Pour ça, on va sur le disque "virtio-win..." qu'on a installé quand on a créé la VM. On lance l'installation de "virtio-win-gt-x64".
+
+![Sans titre 2](https://github.com/user-attachments/assets/74183d15-4481-4395-8785-43a2471e8fe0)
+
+On peut l'aisser les configurations par défaut et cliquer sur next jusqu'à la fin. Puis on peut finir l'installation
+
+![Sans titre 3](https://github.com/user-attachments/assets/403cfc56-ea35-48b4-bc90-3bfadd60aef3)
+
+Maintenant, on peut voir que le champ "Ethernet" a été ajouté. On peut donc configurer une IP statique sur notre serveur.
+
+(On peut aussi modifier le nom de la machine en cliquant sur "computer name" et mettre le bon fuseau horaire en cliquant sur "Time zone".)
+
+Cliquer pour mettre une IP
+![Sans titre 4](https://github.com/user-attachments/assets/5c836e04-e88d-451c-9058-26946c152d56)
+![Sans titre 5](https://github.com/user-attachments/assets/7a7c5fb2-4c61-4384-9b5d-da7d776bf23c)
+![Sans titre 6](https://github.com/user-attachments/assets/84d79b6e-863f-483b-92e1-81a4e8200e42)
+
+
+Choisissez la version IPv4
+
+![Sans titre 7](https://github.com/user-attachments/assets/55a45c33-560f-49d1-9a94-733b09be5855)
