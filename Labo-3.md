@@ -1,4 +1,4 @@
-# Avant de commencer le labo.
+# Avant de commencer le labo:
 
 Supprimé les stockages ZFS sur les hyperviseurs
 
@@ -14,7 +14,7 @@ Créer aussi un répertoire au niveau du data center avec les réglages suivants
 
 
 
-# Création du Windows Server
+# Création du Windows Server:
 
 Créer une nouvelle VM pour le windows server.
 
@@ -22,8 +22,10 @@ Créer une nouvelle VM pour le windows server.
 
 Prenez comme image ISO l'image de Windows Server préalablement installée dans les ISO.
 Ajouter aussi des pilotes "l'iso des pilotes virtio" préalablement téléchargé.
-Voilà les ISO de Windows Server:
-Voilà les l'iso des pilotes virtio:
+
+Voilà les ISO de Windows Server: [lien](https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x409&culture=en-us&country=US) 
+
+Voilà les l'iso des pilotes virtio: [lien](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso)
 
 ![5](https://github.com/user-attachments/assets/b5e172f1-f9f3-498b-adf1-96691ac7c193)
 
@@ -43,11 +45,11 @@ Pour le réseau, choisissez le réseau "LAN".
 
 Confirmer la création de la VM.
 
-# Configurer l'installation de la VM Windows.
-
 ![10](https://github.com/user-attachments/assets/828193bc-fba8-4c2e-8862-4ccf983badc1)
 
 ![11](https://github.com/user-attachments/assets/297f1bdc-2369-4444-9de4-1a327ce8f52f)
+
+# Configurer l'installation de la VM Windows:
 
 ![Sans titre](https://github.com/user-attachments/assets/c571721f-9e00-4a63-af5d-b6ec65e1cb37)
 
