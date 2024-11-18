@@ -1,10 +1,18 @@
-# Pré
+# Avant de commencer le labo.
+
+Supprimé les stockages ZFS sur les hyperviseurs
 
 ![1](https://github.com/user-attachments/assets/0068e627-f6ac-406b-b22a-dd5bec05ce29)
 
+Créer un nouveau répertoire sur chaque hyperviseur.
+
 ![2](https://github.com/user-attachments/assets/c49e5521-5330-4a1a-8a29-9bfc22e61d66)
 
+Créer aussi un répertoire au niveau du data center avec les réglages suivants (image ci-dessous)
+
 ![3](https://github.com/user-attachments/assets/b3c7de14-d760-4906-9fed-909a38f39ba9)
+
+
 
 # début
 
