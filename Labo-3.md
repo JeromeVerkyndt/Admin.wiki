@@ -94,6 +94,9 @@ Choisissez la version IPv4
 
 ![Sans titre 7](https://github.com/user-attachments/assets/55a45c33-560f-49d1-9a94-733b09be5855)
 ![Sans titre 8](https://github.com/user-attachments/assets/897a46f9-9f5e-4a2f-986e-9768a28884c1)
+Pour la VM client la configuration s'arrête ici.
+
+# Installation des services:
 ![Sans titre 9](https://github.com/user-attachments/assets/50ea4aa1-af3d-40b9-8bf8-56afd5b04722)
 ![Sans titre 10](https://github.com/user-attachments/assets/262ee46f-7eb7-4c4e-a0ca-ef59b1785c8f)
 ![Sans titre 11](https://github.com/user-attachments/assets/78bbe3ec-4596-41f7-9b9b-9a65309c0c58)
