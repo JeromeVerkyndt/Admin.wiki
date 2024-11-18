@@ -16,7 +16,7 @@ Créer aussi un répertoire au niveau du data center avec les réglages suivants
 
 # Création du Windows Server
 
-Créer une nouvelle VM
+Créer une nouvelle VM pour le windows server.
 
 ![4](https://github.com/user-attachments/assets/043a933e-b217-4408-ac86-35fd9670dc0b)
 
