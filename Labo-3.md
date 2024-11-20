@@ -48,9 +48,11 @@ Pour le réseau, choisissez le réseau "LAN".
 
 ![9](https://github.com/user-attachments/assets/8807797b-8294-4aab-8201-a1d35ece3de3)
 
-Confirmer la création de la VM.
+Pour le réseau, choisissez le réseau "LAN".
 
 ![10](https://github.com/user-attachments/assets/828193bc-fba8-4c2e-8862-4ccf983badc1)
+
+Confirmer la création de la VM.
 
 ![11](https://github.com/user-attachments/assets/297f1bdc-2369-4444-9de4-1a327ce8f52f)
 
