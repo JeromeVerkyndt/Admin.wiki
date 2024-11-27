@@ -74,4 +74,28 @@ Malheureusement on ne pouvait pas continuer la suite car on n'arrive plus à se 
 alors que on peut voir que notre cluster a bien été créé : 
 ![image](https://github.com/user-attachments/assets/bb65337f-1a43-4595-9af3-2cadbb65c546)
 
+Dans notre centre de données dans les option mettez bien le réseau migration créer dans les paramètre de migration pour qu'il utilise se réseau pour migrer les VMs.
+![1](https://github.com/user-attachments/assets/e27bf6ab-9105-4fec-942c-9de9d307eb50)
+
+# Configuration du SAN
+
+Créer un nouveau stockage (iSCSI) dans le centre de données.
+
+![Sans titre 2](https://github.com/user-attachments/assets/7cd5873b-ca1c-4b45-8719-dff114bee0a7)
+
+Mettez les configuration suivantes
+
+Pour la cible choisissez celle correspondant au numéro de votre groupe(GID) ici le groupe 12. 
+
+![Sans titre 3](https://github.com/user-attachments/assets/f4741672-c685-4f6e-90de-907f5947d85f)
+
+
+Créer un LVM aussi dans le centre de données.
+![Sans titre 4](https://github.com/user-attachments/assets/c86425db-48e8-4f53-a674-3c0c739d9da2)
+
+Mettez les configuration suivantes
+
+Pour le volume de base prenez bien celui de votre groupe(pour ici encore 12).
+
+![Sans titre 5](https://github.com/user-attachments/assets/f2341b4f-fddc-4bd2-a94e-2bf28bceba46)
 
