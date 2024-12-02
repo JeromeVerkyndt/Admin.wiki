@@ -208,7 +208,12 @@ Cliquez sur Find Now, sélectionnez les utilisateurs souhaités, puis ajoutez-le
 ![image](https://github.com/user-attachments/assets/0824fecc-da7d-4fa2-a465-c5b539982621)  
 
 # Ajout machine client dans le réseau  
+Ici on va cliquer sur l'ip en bleu qu'on a mis pour avoir internet, on clique sur 'network' puis sur 'Properties' puis encore sur 'Properties' quand on est dans internet Protocol Version 4 (ICP/IPv4).  
+Ensuite dans 'Prefered DNS server' on met l'ip de notre machine server qui est 10.12.1.1 puis on clique sur 'OK'.  
 ![image](https://github.com/user-attachments/assets/7f4eaa8d-f047-4cc4-ade7-05b66178cc01)  
-![image](https://github.com/user-attachments/assets/5f2881be-7bb6-42bb-b185-d31e038e611d)
+Ici on clique sur le texte bleu du nom de la machine et on clique sur 'change' pour changer le member of vu qu'on veut qu'il soit dans le Domain qu'on a créer. On met le domain qui est 'stu12.lab' et on clique sur 'OK'.   
+![image](https://github.com/user-attachments/assets/5f2881be-7bb6-42bb-b185-d31e038e611d)  
+Ensuite on devrait accéder à une page de connexion utilisateur et on se connecte avec l'utilisateur qu'on a créer sur la machine server.  
+
 
 
