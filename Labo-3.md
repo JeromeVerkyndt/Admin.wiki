@@ -214,6 +214,34 @@ Ensuite dans 'Prefered DNS server' on met l'ip de notre machine server qui est 1
 Ici on clique sur le texte bleu du nom de la machine et on clique sur 'change' pour changer le member of vu qu'on veut qu'il soit dans le Domain qu'on a créer. On met le domain qui est 'stu12.lab' et on clique sur 'OK'.   
 ![image](https://github.com/user-attachments/assets/5f2881be-7bb6-42bb-b185-d31e038e611d)  
 Ensuite on devrait accéder à une page de connexion utilisateur et on se connecte avec l'utilisateur qu'on a créer sur la machine server.  
+![image](https://github.com/user-attachments/assets/5381dbc5-9ecc-4837-b806-13ec16063687)  
+![image](https://github.com/user-attachments/assets/7288d4d2-916d-4a11-8ad1-b6cfa0f79325)  
+restart  
+![image](https://github.com/user-attachments/assets/b3513df1-d9f7-4926-9870-5891cbd806c3)  
+![image](https://github.com/user-attachments/assets/8d3f3eb2-76e4-4c36-ad18-1d5fe3165776)  
+cliquer sur new  
+![image](https://github.com/user-attachments/assets/e060f826-4260-4b16-b542-46be480b009f)  
+
+![image](https://github.com/user-attachments/assets/e1b043e6-beb1-4ffb-8087-1cba744f0dfb)  
+![image](https://github.com/user-attachments/assets/da9409ba-eafa-4817-a15a-f0944dba40e0)  
+![image](https://github.com/user-attachments/assets/5778a36f-771a-4ed5-961d-95c087a28190)  
+![image](https://github.com/user-attachments/assets/fa2c4530-814d-4d2a-9199-6710b29a0469)  
+![image](https://github.com/user-attachments/assets/8c7d6ad3-cd55-4ac9-947c-990bbaab87d7)  
+![image](https://github.com/user-attachments/assets/4e4b3760-7d83-4efe-ad03-711dff7ca68c)  
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
 
 
 
