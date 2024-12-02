@@ -208,5 +208,7 @@ Cliquez sur Find Now, sélectionnez les utilisateurs souhaités, puis ajoutez-le
 ![image](https://github.com/user-attachments/assets/0824fecc-da7d-4fa2-a465-c5b539982621)  
 
 # Ajout machine client dans le réseau  
-![image](https://github.com/user-attachments/assets/7f4eaa8d-f047-4cc4-ade7-05b66178cc01)
+![image](https://github.com/user-attachments/assets/7f4eaa8d-f047-4cc4-ade7-05b66178cc01)  
+![image](https://github.com/user-attachments/assets/5f2881be-7bb6-42bb-b185-d31e038e611d)
+
 
