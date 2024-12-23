@@ -20,3 +20,29 @@ Voici le lien du Labo1:
 [labo1](Pour cela, il suffit de créer une VM  Linux sur l'un des deux serveurs Proxmox en suivant les étapes du labo 1)
 
 ## Installation docker et du conteneur libreNMS:
+Installer docker et docker-compose:
+
+```
+sudo apt update
+sudo apt install docker.io docker-compose
+```
+
+Puis créer un dossier 'librenms' et télécharger le docker compose:
+(Indication venant de la documentation LibresNMS: [Pour Docker](https://docs.librenms.org/Installation/Docker/))
+
+```
+mkdir librenms
+cd librenms
+wget https://github.com/librenms/docker/archive/refs/heads/master.zip
+unzip master.zip
+cd docker-master/examples/compose
+```
+Changer le mot de passe de la DB dans '.env':
+
+![mot de passe](https://github.com/user-attachments/assets/83820637-1429-4484-9b63-ed03a88db5b9)
+
+Activer le docker compose:
+
+```
+sudo docker compose -f compose.yml up -d
+```
