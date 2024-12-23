@@ -1,3 +1,4 @@
+
 # Prérequis 
 Pour réaliser ce labo numéro 5, il faut avoir votre infrastructure Proxmox fonctionnelle avec vos deux serveurs Proxmox sur lesquels vous pouvez déployer des VM dessus qui ont accès à internet, car nous allons déployer le moniteur sur l'un des deux.
 
@@ -94,3 +95,10 @@ Relancer SNMP:
 sudo systemctl restart snmpd
 
 ```
+
+# Synthèse des concepts liés SNMP:
+
+## OID et MIB ?
+## Authentification et community  
+## Les apports de SNMPv3
+## SNMP Traps
