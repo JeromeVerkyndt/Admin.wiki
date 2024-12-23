@@ -66,3 +66,31 @@ http://IP_VM:8000
 Une fois sur l'interface web, créez un compte et connectez-vous et vous verrez normalement ceci quand vous irez dans l'onglet dashboard.
 
 ![board](https://github.com/user-attachments/assets/f9ec2898-4215-4c73-a9a2-56074719c44a)
+
+
+Aller dans ajouter un nouveau device 
+Mettez l'IP du serveur que vous voulez ajouter et mettez un mot de passe
+
+![device](https://github.com/user-attachments/assets/c8bd987c-d0a7-4c23-af0a-fad9c131f148)
+
+
+Du côté de votre serveur Proxmox, installez aussi LibreNMS via sa console.
+
+installé SNMP
+```
+sudo apt update
+sudo apt install snmpd
+
+```
+modifier la ligne en changeant public par votre mot de passe:
+
+```
+rocommunity public  default    -V systemonly
+```
+
+Relancer SNMP:
+
+```
+sudo systemctl restart snmpd
+
+```
