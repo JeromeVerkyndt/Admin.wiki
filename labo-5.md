@@ -1,0 +1,2 @@
+## Prérequis 
+Pour réaliser ce labo numéro 5, il faut avoir votre infrastructure Proxmox fonctionnelle avec vos deux serveurs Proxmox sur lesquels vous pouvez déployer des VM dessus, car nous allons déployer le moniteur sur l'un des deux.
