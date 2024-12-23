@@ -46,3 +46,23 @@ Activer le docker compose:
 ```
 sudo docker compose -f compose.yml up -d
 ```
+
+## Configurer LibreNMS:
+
+Depuis un navigateur qui a accès à internet, connectez-vous en http à votre libres avec.
+
+En local:
+
+'''
+http://localhost:8000
+'''
+
+Depuis une autre machine :
+
+'''
+http://IP_VM:8000
+'''
+
+Une fois sur l'interface web, créez un compte et connectez-vous et vous verrez normalement ceci quand vous irez dans l'onglet dashboard.
+
+![board](https://github.com/user-attachments/assets/f9ec2898-4215-4c73-a9a2-56074719c44a)
