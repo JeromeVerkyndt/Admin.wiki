@@ -53,15 +53,15 @@ Depuis un navigateur qui a accès à internet, connectez-vous en http à votre l
 
 En local:
 
-'''
+```
 http://localhost:8000
-'''
+```
 
 Depuis une autre machine :
 
-'''
+```
 http://IP_VM:8000
-'''
+```
 
 Une fois sur l'interface web, créez un compte et connectez-vous et vous verrez normalement ceci quand vous irez dans l'onglet dashboard.
 
