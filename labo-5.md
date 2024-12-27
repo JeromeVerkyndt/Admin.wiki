@@ -100,18 +100,31 @@ sudo apt update
 sudo apt install snmpd
 
 ```
-modifier la ligne en changeant public par votre mot de passe:
+modifier les lignes suivante dans "/etc/snmp/snmpd.conf":
 
 ```
-rocommunity public  default    -V systemonly
+agentAddress udp:161
+sysLocation "Nom Server"
+sysContact email_admin
 ```
 
 Relancer SNMP:
 
 ```
 sudo systemctl restart snmpd
+sudo systemctl enable snmpd
 
 ```
+Vous pouvez verifiez que ca fonctionne bien avec cette commande:
+
+```
+snmpwalk -v2c -c public localhost
+
+```
+Si ca fonction bien elle vous retourne des information comme dans l'image suivante.
+
+![last](https://github.com/user-attachments/assets/ce540366-7f85-4ed5-acce-623817600413)
+
 
 # Synthèse des concepts liés SNMP:
 
