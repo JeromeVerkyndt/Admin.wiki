@@ -16,11 +16,15 @@ Ici, nous allons vous montrer la méthode avec un conteneur Docker.
 # Installation
 ## Créer une VM Linux:
 
-Pour cela, il suffit de créer une VM  Linux sur l'un des deux serveurs Proxmox en suivant les étapes du labo 1
+Pour cela, il suffit de créer une VM comme au labo 1.
+Ici j'ai utilisé une VM Centos avec interface graphique pour avoir plus facile pour la suite du TP.
+Voila les choses qui on changer comparé au labo 1
 
-Voici le lien du Labo1:
-
-[labo1](Pour cela, il suffit de créer une VM  Linux sur l'un des deux serveurs Proxmox en suivant les étapes du labo 1)
+![Sans titre](https://github.com/user-attachments/assets/5e6be46b-63c8-44f7-af92-72f751f8c494)
+Utiliser un ISO Centos 9.
+![Sans titre 2](https://github.com/user-attachments/assets/7363a80f-0790-4476-8922-72c44896dbf9)
+Le stockage se fait dans VMS depuis la création du cluster.
+![Sans titre 3](https://github.com/user-attachments/assets/aa5ee167-f88c-485b-aac1-f920c27b8cd5)
 
 ## Installation docker et du conteneur libreNMS:
 Installer docker et docker-compose:
