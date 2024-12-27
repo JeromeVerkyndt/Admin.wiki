@@ -25,9 +25,24 @@ Voici le lien du Labo1:
 ## Installation docker et du conteneur libreNMS:
 Installer docker et docker-compose:
 
+Mettez à jour les dépendances 
 ```
 sudo apt update
-sudo apt install docker.io docker-compose
+```
+Configurer le référentiel RPM (référentiel docker) avant d'installer docker
+```
+sudo dnf -y install dnf-plugins-core
+sudo dnf config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+```
+
+Installe les packages Docker:
+```
+sudo dnf install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+```
+
+Démarre Docker engine:
+```
+sudo systemctl enable --now docker
 ```
 
 Puis créer un dossier 'librenms' et télécharger le docker compose:
