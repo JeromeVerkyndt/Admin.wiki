@@ -121,8 +121,14 @@ Si ca fonction bien elle vous retourne des information comme dans l'image suivan
 ![last](https://github.com/user-attachments/assets/ce540366-7f85-4ed5-acce-623817600413)
 
 ### De retour coté http:
-Aller dans ajouter un nouveau device 
-Mettez l'IP du serveur que vous voulez ajouter et mettez un mot de passe
+
+Aller dans ajouter un nouveau device (Device => add Device)
+
+![device](https://github.com/user-attachments/assets/ad8f1920-f58e-4ded-9adf-9d8f09b7e06a)
+
+Normalement le Server est bien ajouter aux devices
+
+![Sans titre 4](https://github.com/user-attachments/assets/c8b2e827-47ee-4448-b3e5-def2abfce754)
 
 
 # Synthèse des concepts liés SNMP:
