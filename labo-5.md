@@ -67,7 +67,7 @@ sudo docker compose -f compose.yml up -d
 
 ## Configurer LibreNMS:
 
-Depuis un navigateur qui a accès à internet, connectez-vous en http à votre libres avec.
+Depuis un navigateur qui a accès à internet, connectez-vous en http à votre libresNMS avec.
 
 En local:
 
